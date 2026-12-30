@@ -35,16 +35,10 @@ py -m venv venv
 **4. Install dependencies**
 
 ```powershell
-pip install -r requirements.txt
+pip install -m django
 ```
 
-**5. Run database migrations**
-
-```powershell
-python manage.py migrate
-```
-
-**6. Start the Django development server**
+**5. Start the Django development server**
 
 ```powershell
 python manage.py runserver
