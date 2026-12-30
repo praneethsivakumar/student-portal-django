@@ -29,7 +29,7 @@ py -m venv venv
 **3. Activate the virtual environment**
 
 ```powershell
-.\venv\Scripts\Activate.ps1
+venv\Scripts\Activate
 ```
 
 **4. Install dependencies**
